@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+# Experiment artifacts (regenerable from the runners)
+multiseed_*.json
+sensitivity_*.json
+independent_ioc_*.json
+scaffold_ep*_*.json
+scaffold_only_ep*_*.json
+results/
